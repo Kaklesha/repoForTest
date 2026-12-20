@@ -1,0 +1,8 @@
+.shell {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(1100px 420px at 50% -220px, rgba(91, 134, 179, 0.1), transparent 70%),
+    var(--bg);
+}

@@ -1,0 +1,66 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 24px;
+  border: 1px solid #e1e8ef;
+  border-radius: 14px;
+  background: #fbfcfd;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.line {
+  border-radius: 999px;
+  background: linear-gradient(90deg, #edf1f5 25%, #f7f9fb 37%, #edf1f5 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.3s ease-in-out infinite;
+}
+
+.lineMeta {
+  width: min(280px, 70%);
+  height: 12px;
+}
+
+.lineTitle {
+  width: min(420px, 85%);
+  height: 24px;
+}
+
+.lineSub {
+  width: min(240px, 55%);
+  height: 12px;
+}
+
+.lineBadge {
+  width: 110px;
+  height: 34px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .card {
+    flex-direction: column;
+  }
+}

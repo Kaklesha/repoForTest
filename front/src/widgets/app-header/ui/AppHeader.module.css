@@ -1,0 +1,98 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 72px;
+  padding: 16px 48px;
+  border-bottom: 1px solid #dfe6ee;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background: var(--dark-bg);
+  color: #ffffff;
+  border-radius: 8px;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.brandName {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--text-h);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.brandDivider {
+  color: #a5b2c1;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.brandSection {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #d5e1d8;
+  background: #f3f9f4;
+  color: #287047;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3aa165;
+  box-shadow: 0 0 0 3px rgba(58, 161, 101, 0.14);
+}
+
+@media (max-width: 1024px) {
+  .header {
+    padding-inline: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header {
+    padding-inline: 20px;
+  }
+
+  .statusPill {
+    display: none;
+  }
+}

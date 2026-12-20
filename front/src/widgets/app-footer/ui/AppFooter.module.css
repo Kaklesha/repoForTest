@@ -1,0 +1,29 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  min-height: 72px;
+  padding: 20px 48px;
+  border-top: 1px solid #dfe6ee;
+  background: var(--dark-bg);
+  color: #9fb0c3;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding-inline: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding-inline: 20px;
+    justify-content: center;
+    text-align: center;
+  }
+}
