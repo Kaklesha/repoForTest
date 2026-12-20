@@ -33,7 +33,7 @@ export const mockRuns: Run[] = [
   },
   {
     id: 'run_1e2f3a4b',
-    name: 'Lint & Typecheck',
+    name: 'Lint And Typecheck',
     repository: 'acme-corp/shared-ui',
     branch: 'fix/button-focus-ring',
     status: 'failed',
@@ -43,7 +43,7 @@ export const mockRuns: Run[] = [
       '[09:40:03] Checking code formatting with Prettier...',
       '[09:40:12] Running ESLint...',
       '[09:40:28] Running tsc --noEmit...',
-      "[09:40:34] ERROR: src/components/Button.tsx(42,15): Property 'variant' does not exist on type 'ButtonProps'.",
+      '[09:40:34] ERROR: src/components/Button.tsx(42,15): Property variant does not exist on type ButtonProps.',
       '[09:40:34] Process exited with code 1.',
     ],
     result: 'Typecheck failed with 1 error',
@@ -55,7 +55,9 @@ export const mockRuns: Run[] = [
     branch: 'main',
     status: 'queued',
     createdAt: '2026-12-19T11:32:50Z',
-    logs: ['[11:32:50] Run queued. Waiting for an available runner...'],
+    logs: [
+      '[11:32:50] Run queued. Waiting for an available runner...',
+    ],
   },
   {
     id: 'run_3b4c5d6e',
@@ -72,7 +74,37 @@ export const mockRuns: Run[] = [
     ],
     result: 'registry.acme.internal/billing-worker:1.8.0',
   },
-];
+  {
+    id: 'run_8d9e0f1a',
+    name: 'Security Vulnerability Scan',
+    repository: 'acme-corp/auth-service',
+    branch: 'chore/bump-dependencies',
+    status: 'failed',
+    createdAt: '2026-12-19T08:05:00Z',
+    durationSeconds: 58,
+    logs: [
+      '[08:05:04] Fetching dependency tree...',
+      '[08:05:22] Running Trivy & npm audit...',
+      '[08:05:56] CRITICAL: CVE-2026-4192 found in package jsonwebtoken@8.5.1.',
+      '[08:05:58] Security gate blocked pipeline. Exit code 1.',
+    ],
+    result: 'Blocked by 1 critical vulnerability',
+  },
+  {
+    id: 'run_2c3d4e5f',
+    name: 'Terraform Staging Plan',
+    repository: 'acme-corp/cloud-infrastructure',
+    branch: 'feat/rds-read-replica',
+    status: 'running',
+    createdAt: '2026-12-19T11:31:00Z',
+    logs: [
+      '[11:31:03] Initializing Terraform backend (s3://acme-tf-state)...',
+      '[11:31:18] Acquiring state lock...',
+      '[11:31:24] Refreshing AWS resource state (42/67 resources checked)...',
+    ],
+  },
+]
+
 
 export function fetchRunsApiMock(): Promise<Run[]> {
   return new Promise((resolve) => {

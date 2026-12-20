@@ -80,7 +80,7 @@
 
 .filterBtn:hover {
   border-color: #8fa1b6;
-  color: var(--text-h);
+  color: var(--surface);
 }
 
 .filterBtn:focus-visible {
