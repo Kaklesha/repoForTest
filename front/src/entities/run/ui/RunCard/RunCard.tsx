@@ -1,6 +1,6 @@
-import type { Run } from '../model/types';
-import { formatDate, formatDuration } from '../lib/format';
-import { StatusBadge } from './StatusBadge';
+import type { Run } from '@/entities/run/model/types';
+import { formatDate, formatDuration } from '@/entities/run/lib/format';
+import { StatusBadge } from '@/entities/run/ui/StatusBadge/StatusBadge';
 import styles from './RunCard.module.css';
 
 type Props = {

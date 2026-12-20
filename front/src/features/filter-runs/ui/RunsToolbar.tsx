@@ -1,4 +1,4 @@
-import { STATUS_FILTERS, type FilterStatus } from '../model/filters';
+import { STATUS_FILTERS, type FilterStatus } from '@/features/filter-runs/model/filters';
 import styles from './RunsToolbar.module.css';
 
 type Props = {

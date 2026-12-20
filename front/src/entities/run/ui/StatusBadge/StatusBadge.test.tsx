@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import type { RunStatus } from '../model/types';
-import { STATUS_CONFIG } from '../model/status';
+import type { RunStatus } from '@/entities/run/model/types';
+import { STATUS_CONFIG } from '@/entities/run/model/status';
 import { StatusBadge } from './StatusBadge';
 
 describe('StatusBadge', () => {

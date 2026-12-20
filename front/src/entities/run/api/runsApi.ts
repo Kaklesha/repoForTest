@@ -1,4 +1,4 @@
-import type { Run } from '../model/types';
+import type { Run } from '@/entities/run/model/types';
 
 export const mockRuns: Run[] = [
   {

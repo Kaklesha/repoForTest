@@ -18,6 +18,8 @@
   border-radius: 20px;
   box-shadow: 0 24px 70px rgba(9, 19, 31, 0.2);
   padding: 28px 28px 32px;
+    scrollbar-width: thin; /* auto | thin | none */
+  scrollbar-color: var(--text-muted) #e0e7ff; /* бегунок дорожка */
 }
 
 .topBar {

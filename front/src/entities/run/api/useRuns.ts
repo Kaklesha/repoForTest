@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import type { Run } from '../model/types';
+import type { Run } from '@/entities/run/model/types';
 import { fetchRunsApiMock } from './runsApi';
 
 export function useRuns() {

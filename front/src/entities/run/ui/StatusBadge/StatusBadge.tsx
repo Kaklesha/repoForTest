@@ -1,5 +1,5 @@
-import type { RunStatus } from '../model/types';
-import { STATUS_CONFIG } from '../model/status';
+import type { RunStatus } from '@/entities/run/model/types';
+import { STATUS_CONFIG } from '@/entities/run/model/status';
 import styles from './StatusBadge.module.css';
 
 type Props = {

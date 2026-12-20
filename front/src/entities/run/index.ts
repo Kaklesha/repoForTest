@@ -4,5 +4,5 @@ export type { StatusTone } from './model/status';
 export { formatDate, formatDuration } from './lib/format';
 export { fetchRunsApiMock, mockRuns } from './api/runsApi';
 export { useRuns } from './api/useRuns';
-export { RunCard } from './ui/RunCard';
-export { StatusBadge } from './ui/StatusBadge';
+export { RunCard } from './ui/RunCard/RunCard';
+export { StatusBadge } from './ui/StatusBadge/StatusBadge';
